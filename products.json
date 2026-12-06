@@ -5,21 +5,39 @@
   "products": [
     {
       "id": 1,
-      "name": "업무용 접이식 노트북 거치대",
-      "reason": "노트북 눈높이를 올려 목이 편하고, 접어서 가방에 넣기 좋습니다.",
+      "name": "홈플래닛 메탈 쿨링홀 노트북 거치대 (블랙)",
+      "reason": "목·어깨 뻐근할 때 시선 높이 딱 잡아 주는 1만 원대 국민 거치대",
       "category": "업무·테크",
-      "url": "https://www.coupang.com/np/search?q=%EC%A0%91%EC%9D%B4%EC%8B%9D%20%EB%85%B8%ED%8A%B8%EB%B6%81%20%EA%B1%B0%EC%B9%98%EB%8C%80",
-      "sample": true,
-      "partner": false
+      "url": "https://link.coupang.com/a/jfAAUo3fiu",
+      "sample": false,
+      "partner": true
     },
     {
       "id": 2,
-      "name": "C타입 100W 초고속 멀티 충전기",
-      "reason": "노트북·폰·이어폰을 한 번에 충전해 출장 가방이 가벼워집니다.",
+      "name": "BEVID GaN 65W 3포트 초고속 충전기 (블랙)",
+      "reason": "노트북·폰·워치 한 번에 65W 초고속 충전, 책상 위 선 정리 끝",
       "category": "업무·테크",
-      "url": "https://www.coupang.com/np/search?q=C%ED%83%80%EC%9E%85%20100W%20%EB%A9%80%ED%8B%B0%20%EC%B6%A9%EC%A0%84%EA%B8%B0",
-      "sample": true,
-      "partner": false
+      "url": "https://link.coupang.com/a/jfACk4qBpY",
+      "sample": false,
+      "partner": true
+    },
+    {
+      "id": 3,
+      "name": "로이체 인체공학 저소음 버티컬 무선 마우스 RX-800V (블랙)",
+      "reason": "오래 마우스 잡아도 손목 편한 저소음 충전식 버티컬 마우스",
+      "category": "업무·테크",
+      "url": "https://link.coupang.com/a/jfADC6vWoK",
+      "sample": false,
+      "partner": true
+    },
+    {
+      "id": 4,
+      "name": "디지털케미 5포트 C타입 멀티포트 USB 허브 DCH-H301 (은색)",
+      "reason": "C타입 포트 부족할 때 HDMI·USB 한 번에 해결하는 5포트 허브",
+      "category": "업무·테크",
+      "url": "https://link.coupang.com/a/jfAE5cr86m",
+      "sample": false,
+      "partner": true
     }
   ]
 }
