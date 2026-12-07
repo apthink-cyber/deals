@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "channel": "프리스토리지",
   "disclosure": "이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
   "products": [
@@ -45,6 +45,15 @@
       "reason": "모니터 위에 얹기만 하면 화면 반사 없이 책상만 밝히는 1만 원대 눈편한 조명",
       "category": "업무·테크",
       "url": "https://link.coupang.com/a/jgeYrAvo3E",
+      "sample": false,
+      "partner": true
+    },
+    {
+      "id": 6,
+      "name": "오아 듀얼미스트 미니 휴대용 초음파 탁상용 무선가습기 OA-HM048 (화이트)",
+      "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
+      "category": "생활·가전",
+      "url": "https://link.coupang.com/a/jhWPexWT4m",
       "sample": false,
       "partner": true
     }
