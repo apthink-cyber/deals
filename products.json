@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "channel": "프리스토리지",
   "disclosure": "이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
   "products": [
@@ -54,6 +54,15 @@
       "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
       "category": "생활·가전",
       "url": "https://link.coupang.com/a/jhWPexWT4m",
+      "sample": false,
+      "partner": true
+    },
+    {
+      "id": 7,
+      "name": "하리엘 따뜻한 리멤버 꽃무늬 조끼 (아이보리·네이비 등 5color, 44~66)",
+      "reason": "김장철 할머니·엄마 조끼로 인기, 꽃무늬 누빔에 무료배송 10,900원(38% 할인) — 상품평 799개 평점 4.5",
+      "category": "생활·패션",
+      "url": "https://link.coupang.com/a/jiRw4AFvHg",
       "sample": false,
       "partner": true
     }
