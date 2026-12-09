@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "channel": "프리스토리지",
   "disclosure": "이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
   "products": [
@@ -89,6 +89,18 @@
       "category": "생활·건강",
       "url": "https://link.coupang.com/a/jjo7otZrUa",
       "updated": "2026-12-08",
+      "sample": false,
+      "partner": true
+    },
+    {
+      "id": 9,
+      "name": "일상담다 하루종일 편한 체중분산 메모리폼 방석 (대형 45×45×5cm, 그레이)",
+      "reason": "하루 8시간 앉는 직장인용 고밀도 메모리폼 방석 — 정가 34,900원에서 51% 할인한 16,800원, 상품평 803개·평점 4.5, 로켓배송",
+      "point": "체중분산 메모리폼 16,800원",
+      "image": "images/p9.jpg",
+      "category": "생활·인테리어",
+      "url": "https://link.coupang.com/a/jlgcvyio0q",
+      "updated": "2026-12-09",
       "sample": false,
       "partner": true
     }
