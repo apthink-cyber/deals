@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "channel": "프리스토리지",
   "disclosure": "이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
   "products": [
@@ -101,6 +101,18 @@
       "category": "생활·인테리어",
       "url": "https://link.coupang.com/a/jlgcvyio0q",
       "updated": "2026-12-09",
+      "sample": false,
+      "partner": true
+    },
+    {
+      "id": 10,
+      "name": "에르먼 국내 제조 PIO 2단 쿠션 발받침대 기본형 (그레이)",
+      "reason": "책상 밑에서 다리 붓고 꼬일 때 발만 올려도 편해지는 2단 쿠션 발받침대 — 상품평 8,274개·평점 5.0, 정가 50,000원에서 40% 할인한 29,800원, 로켓배송",
+      "point": "후기 8,274개 · 29,800원",
+      "image": "images/p10.jpg",
+      "category": "업무·테크",
+      "url": "https://link.coupang.com/a/jlHFvFXKAC",
+      "updated": "2026-12-10",
       "sample": false,
       "partner": true
     }
