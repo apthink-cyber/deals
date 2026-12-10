@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "channel": "프리스토리지",
   "disclosure": "이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
   "products": [
@@ -113,6 +113,18 @@
       "category": "업무·테크",
       "url": "https://link.coupang.com/a/jlHFvFXKAC",
       "updated": "2026-12-10",
+      "sample": false,
+      "partner": true
+    },
+    {
+      "id": 11,
+      "name": "DUGN 양면 극세사 망토 똑딱이 담요 대형 고급형 중량UP",
+      "reason": "두르면 팔이 묶이는 담요 대신, 똑딱이로 입으면 두 손이 자유로운 사무실 입는 담요 — 정가 29,900원에서 43% 할인한 16,890원, 상품평 1,315개·평점 5.0, 로켓배송",
+      "point": "똑딱이 입는 담요 16,890원",
+      "image": "images/p11.jpg",
+      "category": "생활·패션",
+      "url": "https://link.coupang.com/a/jnmlsLqe0i",
+      "updated": "2026-12-11",
       "sample": false,
       "partner": true
     }
