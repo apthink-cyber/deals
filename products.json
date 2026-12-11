@@ -1,144 +1,156 @@
 {
-  "updated": "2026-12-11",
-  "channel": "프리스토리지",
-  "disclosure": "이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
-  "products": [
-    {
-      "id": 1,
-      "name": "홈플래닛 메탈 쿨링홀 노트북 거치대 (블랙)",
-      "reason": "목·어깨 뻐근할 때 시선 높이 딱 잡아 주는 1만 원대 국민 거치대",
-      "point": "1만 원대 국민 거치대",
-      "image": "images/p1.jpg",
-      "category": "업무·테크",
-      "url": "https://link.coupang.com/a/jfAAUo3fiu",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 2,
-      "name": "BEVID GaN 65W 3포트 초고속 충전기 (블랙)",
-      "reason": "노트북·폰·워치 한 번에 65W 초고속 충전, 책상 위 선 정리 끝",
-      "point": "65W 3포트 초고속 충전",
-      "image": "images/p2.jpg",
-      "category": "업무·테크",
-      "url": "https://link.coupang.com/a/jfACk4qBpY",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 3,
-      "name": "로이체 인체공학 저소음 버티컬 무선 마우스 RX-800V (블랙)",
-      "reason": "오래 마우스 잡아도 손목 편한 저소음 충전식 버티컬 마우스",
-      "point": "저소음 충전식 버티컬",
-      "image": "images/p3.jpg",
-      "category": "업무·테크",
-      "url": "https://link.coupang.com/a/jfADC6vWoK",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 4,
-      "name": "디지털케미 5포트 C타입 멀티포트 USB 허브 DCH-H301 (은색)",
-      "reason": "C타입 포트 부족할 때 HDMI·USB 한 번에 해결하는 5포트 허브",
-      "point": "HDMI·USB 5포트 확장",
-      "image": "images/p4.jpg",
-      "category": "업무·테크",
-      "url": "https://link.coupang.com/a/jfAE5cr86m",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 5,
-      "name": "홈플래닛 LED 모니터 조명 터치식 스크린바 (블랙)",
-      "reason": "모니터 위에 얹기만 하면 화면 반사 없이 책상만 밝히는 1만 원대 눈편한 조명",
-      "point": "화면 반사 없는 스크린바",
-      "image": "images/p5.jpg",
-      "category": "업무·테크",
-      "url": "https://link.coupang.com/a/jgeYrAvo3E",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 6,
-      "name": "오아 듀얼미스트 미니 휴대용 초음파 탁상용 무선가습기 OA-HM048 (화이트)",
-      "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
-      "point": "충전식 듀얼 분사 가습기",
-      "image": "images/p6.jpg",
-      "category": "생활·가전",
-      "url": "https://link.coupang.com/a/jhWPexWT4m",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 7,
-      "name": "하리엘 따뜻한 리멤버 꽃무늬 조끼 (아이보리·네이비 등 5color, 44~66)",
-      "reason": "김장철 할머니·엄마 조끼로 인기, 꽃무늬 누빔에 무료배송 10,900원(38% 할인) — 상품평 799개 평점 4.5",
-      "point": "무료배송 10,900원 · 평점 4.5",
-      "image": "images/p7.jpg",
-      "category": "생활·패션",
-      "url": "https://link.coupang.com/a/jiRw4AFvHg",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 8,
-      "name": "가그린 제로 구강청결제 1.2L x 2개 (동아제약)",
-      "reason": "한 달에 3만 명이 사 간 가글 — 상품평 16만 개·평점 4.8, 불소 배합 순한맛 2.4L를 8,990원(62% 할인)에",
-      "point": "한 달 3만 명 · 2.4L 8,990원",
-      "image": "images/p8.jpg",
-      "category": "생활·건강",
-      "url": "https://link.coupang.com/a/jjo7otZrUa",
-      "updated": "2026-12-08",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 9,
-      "name": "일상담다 하루종일 편한 체중분산 메모리폼 방석 (대형 45×45×5cm, 그레이)",
-      "reason": "하루 8시간 앉는 직장인용 고밀도 메모리폼 방석 — 정가 34,900원에서 51% 할인한 16,800원, 상품평 803개·평점 4.5, 로켓배송",
-      "point": "체중분산 메모리폼 16,800원",
-      "image": "images/p9.jpg",
-      "category": "생활·인테리어",
-      "url": "https://link.coupang.com/a/jlgcvyio0q",
-      "updated": "2026-12-09",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 10,
-      "name": "에르먼 국내 제조 PIO 2단 쿠션 발받침대 기본형 (그레이)",
-      "reason": "책상 밑에서 다리 붓고 꼬일 때 발만 올려도 편해지는 2단 쿠션 발받침대 — 상품평 8,274개·평점 5.0, 정가 50,000원에서 40% 할인한 29,800원, 로켓배송",
-      "point": "후기 8,274개 · 29,800원",
-      "image": "images/p10.jpg",
-      "category": "업무·테크",
-      "url": "https://link.coupang.com/a/jlHFvFXKAC",
-      "updated": "2026-12-10",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 11,
-      "name": "DUGN 양면 극세사 망토 똑딱이 담요 대형 고급형 중량UP",
-      "reason": "두르면 팔이 묶이는 담요 대신, 똑딱이로 입으면 두 손이 자유로운 사무실 입는 담요 — 정가 29,900원에서 43% 할인한 16,890원, 상품평 1,315개·평점 5.0, 로켓배송",
-      "point": "똑딱이 입는 담요 16,890원",
-      "image": "images/p11.jpg",
-      "category": "생활·패션",
-      "url": "https://link.coupang.com/a/jnmlsLqe0i",
-      "updated": "2026-12-11",
-      "sample": false,
-      "partner": true
-    },
-    {
-      "id": 12,
-      "name": "모드에버 디지털 온열 데스크 마우스 매트 (gray, 1개)",
-      "reason": "겨울 사무실에서 마우스 쥔 손이 얼 때, 키보드·마우스 아래를 넓게 데워 주는 온열 데스크 매트 — 상품평 515개·평점 5.0, 28,590원, 무료배송·무료반품",
-      "point": "손 시린 책상 28,590원",
-      "image": "images/p12.jpg",
-      "category": "업무·테크",
-      "url": "https://link.coupang.com/a/jnSYd1AUFM",
-      "updated": "2026-12-11",
-      "sample": false,
-      "partner": true
-    }
-  ]
+ "updated": "2026-12-11",
+ "channel": "프리스토리지",
+ "disclosure": "이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
+ "products": [
+  {
+   "id": 1,
+   "name": "홈플래닛 메탈 쿨링홀 노트북 거치대 (블랙)",
+   "reason": "목·어깨 뻐근할 때 시선 높이 딱 잡아 주는 1만 원대 국민 거치대",
+   "point": "1만 원대 국민 거치대",
+   "image": "images/p1.jpg",
+   "category": "업무·테크",
+   "url": "https://link.coupang.com/a/jfAAUo3fiu",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 2,
+   "name": "BEVID GaN 65W 3포트 초고속 충전기 (블랙)",
+   "reason": "노트북·폰·워치 한 번에 65W 초고속 충전, 책상 위 선 정리 끝",
+   "point": "65W 3포트 초고속 충전",
+   "image": "images/p2.jpg",
+   "category": "업무·테크",
+   "url": "https://link.coupang.com/a/jfACk4qBpY",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 3,
+   "name": "로이체 인체공학 저소음 버티컬 무선 마우스 RX-800V (블랙)",
+   "reason": "오래 마우스 잡아도 손목 편한 저소음 충전식 버티컬 마우스",
+   "point": "저소음 충전식 버티컬",
+   "image": "images/p3.jpg",
+   "category": "업무·테크",
+   "url": "https://link.coupang.com/a/jfADC6vWoK",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 4,
+   "name": "디지털케미 5포트 C타입 멀티포트 USB 허브 DCH-H301 (은색)",
+   "reason": "C타입 포트 부족할 때 HDMI·USB 한 번에 해결하는 5포트 허브",
+   "point": "HDMI·USB 5포트 확장",
+   "image": "images/p4.jpg",
+   "category": "업무·테크",
+   "url": "https://link.coupang.com/a/jfAE5cr86m",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 5,
+   "name": "홈플래닛 LED 모니터 조명 터치식 스크린바 (블랙)",
+   "reason": "모니터 위에 얹기만 하면 화면 반사 없이 책상만 밝히는 1만 원대 눈편한 조명",
+   "point": "화면 반사 없는 스크린바",
+   "image": "images/p5.jpg",
+   "category": "업무·테크",
+   "url": "https://link.coupang.com/a/jgeYrAvo3E",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 6,
+   "name": "오아 듀얼미스트 미니 휴대용 초음파 탁상용 무선가습기 OA-HM048 (화이트)",
+   "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
+   "point": "충전식 듀얼 분사 가습기",
+   "image": "images/p6.jpg",
+   "category": "생활·가전",
+   "url": "https://link.coupang.com/a/jhWPexWT4m",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 7,
+   "name": "하리엘 따뜻한 리멤버 꽃무늬 조끼 (아이보리·네이비 등 5color, 44~66)",
+   "reason": "김장철 할머니·엄마 조끼로 인기, 꽃무늬 누빔에 무료배송 10,900원(38% 할인) — 상품평 799개 평점 4.5",
+   "point": "무료배송 10,900원 · 평점 4.5",
+   "image": "images/p7.jpg",
+   "category": "생활·패션",
+   "url": "https://link.coupang.com/a/jiRw4AFvHg",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 8,
+   "name": "가그린 제로 구강청결제 1.2L x 2개 (동아제약)",
+   "reason": "한 달에 3만 명이 사 간 가글 — 상품평 16만 개·평점 4.8, 불소 배합 순한맛 2.4L를 8,990원(62% 할인)에",
+   "point": "한 달 3만 명 · 2.4L 8,990원",
+   "image": "images/p8.jpg",
+   "category": "생활·건강",
+   "url": "https://link.coupang.com/a/jjo7otZrUa",
+   "updated": "2026-12-08",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 9,
+   "name": "일상담다 하루종일 편한 체중분산 메모리폼 방석 (대형 45×45×5cm, 그레이)",
+   "reason": "하루 8시간 앉는 직장인용 고밀도 메모리폼 방석 — 정가 34,900원에서 51% 할인한 16,800원, 상품평 803개·평점 4.5, 로켓배송",
+   "point": "체중분산 메모리폼 16,800원",
+   "image": "images/p9.jpg",
+   "category": "생활·인테리어",
+   "url": "https://link.coupang.com/a/jlgcvyio0q",
+   "updated": "2026-12-09",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 10,
+   "name": "에르먼 국내 제조 PIO 2단 쿠션 발받침대 기본형 (그레이)",
+   "reason": "책상 밑에서 다리 붓고 꼬일 때 발만 올려도 편해지는 2단 쿠션 발받침대 — 상품평 8,274개·평점 5.0, 정가 50,000원에서 40% 할인한 29,800원, 로켓배송",
+   "point": "후기 8,274개 · 29,800원",
+   "image": "images/p10.jpg",
+   "category": "업무·테크",
+   "url": "https://link.coupang.com/a/jlHFvFXKAC",
+   "updated": "2026-12-10",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 11,
+   "name": "DUGN 양면 극세사 망토 똑딱이 담요 대형 고급형 중량UP",
+   "reason": "두르면 팔이 묶이는 담요 대신, 똑딱이로 입으면 두 손이 자유로운 사무실 입는 담요 — 정가 29,900원에서 43% 할인한 16,890원, 상품평 1,315개·평점 5.0, 로켓배송",
+   "point": "똑딱이 입는 담요 16,890원",
+   "image": "images/p11.jpg",
+   "category": "생활·패션",
+   "url": "https://link.coupang.com/a/jnmlsLqe0i",
+   "updated": "2026-12-11",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 12,
+   "name": "모드에버 디지털 온열 데스크 마우스 매트 (gray, 1개)",
+   "reason": "겨울 사무실에서 마우스 쥔 손이 얼 때, 키보드·마우스 아래를 넓게 데워 주는 온열 데스크 매트 — 상품평 515개·평점 5.0, 28,590원, 무료배송·무료반품",
+   "point": "손 시린 책상 28,590원",
+   "image": "images/p12.jpg",
+   "category": "업무·테크",
+   "url": "https://link.coupang.com/a/jnSYd1AUFM",
+   "updated": "2026-12-11",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 13,
+   "name": "프리옴 푸드워머 접이식 보온 패드 (아이보리, BK-059Ivory, 473×324mm)",
+   "reason": "상 차려 놓으면 금세 식는 국·반찬, 접이식 전기 보온 매트에 올려 두면 마지막 숟가락까지 따뜻 — 정가 59,000원에서 49% 할인한 29,800원, 상품평 1,650개·평점 5.0, 로켓배송·무료배송",
+   "point": "마지막 숟가락까지 따뜻 29,800원",
+   "image": "images/p13.jpg",
+   "category": "생활·주방",
+   "url": "https://link.coupang.com/a/jokBFGAJ3s",
+   "updated": "2026-12-11",
+   "sample": false,
+   "partner": true
+  }
+ ]
 }
