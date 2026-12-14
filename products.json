@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "channel": "프리스토리지",
  "disclosure": "이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
  "products": [
@@ -221,6 +221,18 @@
    "category": "생활·가전",
    "url": "https://link.coupang.com/a/jrZTIK5BRY",
    "updated": "2026-12-13",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 20,
+   "name": "세종 참숯 옥 맥반석 허리복부 찜질기 (SH1200, 혼합색상)",
+   "reason": "하루 8시간 의자에 앉아 허리만 시린 겨울 — 콘센트만 꽂으면 참숯·옥·맥반석이 은은하게 데워주는 허리·복부 전용 찜질기. 123×22cm로 허리를 감싸고, 4단계 온도조절에 타이머·과열방지, 소비전력 60W. 10% 할인한 28,530원, 평점 4.7·상품평 961개, 무료배송.",
+   "point": "허리 감싸는 찜질기 28,530원",
+   "image": "images/p20.jpg",
+   "category": "생활·건강",
+   "url": "https://link.coupang.com/a/jsRtMimCuy",
+   "updated": "2026-12-14",
    "sample": false,
    "partner": true
   }
