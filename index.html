@@ -85,6 +85,16 @@
 
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 1px 2px rgba(16,18,24,.04)}
 
+  /* ── 가격·할인율 ── */
+  .price-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0;line-height:1.2}
+  .price{font-size:16.5px;font-weight:900;letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums}
+  .was{font-size:11.5px;font-weight:600;color:var(--ink-3);text-decoration:line-through;font-variant-numeric:tabular-nums}
+  .dc{
+    display:inline-flex;align-items:center;height:19px;padding:0 6px;border-radius:6px;
+    background:var(--accent-soft);border:1px solid #f6cbc6;color:#c02b21;
+    font-size:10.5px;font-weight:900;letter-spacing:-.01em;white-space:nowrap;font-variant-numeric:tabular-nums;
+  }
+
   /* 최신 상품 하이라이트 (가로형) */
   .hero{display:flex;gap:14px;padding:14px;margin-bottom:14px;position:relative;overflow:hidden}
   .hero .thumb{width:112px;height:112px;flex:0 0 112px;border-radius:12px;overflow:hidden;background:#f7f8fa}
@@ -95,6 +105,8 @@
     background:var(--accent);color:#fff;font-size:10.5px;font-weight:900;letter-spacing:.06em;
   }
   .hero .tag{font-size:10.5px;font-weight:700;color:var(--ink-3);align-self:flex-start}
+  .hero .price-row{gap:7px;margin-top:1px}
+  .hero .price{font-size:18px}
   .hero h2{margin:0;font-size:15.5px;line-height:1.4;font-weight:800;letter-spacing:-.01em;word-break:keep-all;
     display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .hero .point{margin:0;font-size:12px;line-height:1.4;color:var(--accent);font-weight:800;word-break:keep-all;
@@ -119,6 +131,9 @@
   .tile .point{margin:0;font-size:11.5px;line-height:1.45;color:var(--accent);font-weight:700;word-break:keep-all;
     display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
   .tile .tag{font-size:10.5px;font-weight:700;color:var(--ink-3);align-self:flex-start}
+  .tile .price-row{gap:5px}
+  .tile .price{font-size:14.5px}
+  .tile .dc{height:18px;padding:0 5px;font-size:10px}
   .tile .cta{
     margin-top:auto;display:flex;align-items:center;justify-content:center;gap:4px;height:36px;border-radius:10px;
     border:1.5px solid #f0d0cd;background:#fff;color:var(--accent);font-size:12.5px;font-weight:800;text-decoration:none;
@@ -170,7 +185,7 @@
       <input id="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="상품명 검색 (예: 거치대, 가습기)" aria-label="상품명 검색" />
       <button id="clearBtn" type="button" aria-label="검색어 지우기">×</button>
     </div>
-    <p class="hint">쇼츠의 <b>“3번 상품”</b> → 검색창에 <b>3</b>만 입력해도 찾아요</p>
+    <p class="hint">유튜브·인스타 프로필에서 바로 들어오셨나요? 상품명이나 키워드로 검색해 보세요</p>
     <div class="chips" id="chips" role="group" aria-label="카테고리 필터"></div>
   </div>
 </div>
@@ -214,6 +229,27 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
+  /* 가격 표기: 25900 → "25,900원" */
+  function won(n) {
+    return Number(n).toLocaleString("ko-KR") + "원";
+  }
+
+  /* price·discount 필드가 있을 때만 가격 줄을 그린다 (없는 상품도 레이아웃 유지) */
+  function priceHTML(p, showList) {
+    if (p.price == null || p.price === "") return "";
+    var priceNum = Number(p.price);
+    if (!isFinite(priceNum)) return "";
+    var dcNum = Number(p.discount);
+    var hasDc = isFinite(dcNum) && dcNum > 0;
+    var listNum = Number(p.listPrice);
+    var hasList = hasDc && isFinite(listNum) && listNum > priceNum;
+    return '<p class="price-row">' +
+      (showList && hasList ? '<span class="was">' + won(listNum) + "</span>" : "") +
+      '<span class="price">' + won(priceNum) + "</span>" +
+      (hasDc ? '<span class="dc">' + dcNum + "% 할인</span>" : "") +
+      "</p>";
+  }
+
   /* 최신(id 큰 순) → 오래된 순 */
   function all() {
     return state.products.slice().sort(function (a, b) { return Number(b.id) - Number(a.id); });
@@ -248,7 +284,8 @@
       /* 번호로 들어온 경우(쇼츠의 "N번") 해당 id 상품 */
       if (idMode) return Number(p.id) === qNum;
 
-      var hay = [p.name, p.reason, p.point, p.category, "#" + p.id, p.id + "번"].join(" ").toLowerCase();
+      var hay = [p.name, p.reason, p.point, p.category, "#" + p.id, p.id + "번",
+        p.price != null ? String(p.price) : "", p.price != null ? won(p.price) : ""].join(" ").toLowerCase();
       return hay.indexOf(qLower) !== -1;
     });
   }
@@ -269,6 +306,7 @@
         '<div class="body">' +
           (isNew ? '<span class="badge-new">NEW</span>' : '<span class="tag">' + esc(p.category) + '</span>') +
           "<h2>" + esc(p.name) + "</h2>" +
+          priceHTML(p, true) +
           (p.point ? '<p class="point">' + esc(p.point) + "</p>" : "") +
           '<p class="reason">' + esc(p.reason) + "</p>" +
           '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
@@ -285,6 +323,7 @@
         '<div class="body">' +
           '<span class="tag">' + esc(p.category) + "</span>" +
           "<h3>" + esc(p.name) + "</h3>" +
+          priceHTML(p, false) +
           (p.point ? '<p class="point">' + esc(p.point) + "</p>" : "") +
           '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
             'aria-label="' + esc(p.name) + ' 보러가기 (새 창)">보러가기</a>' +
