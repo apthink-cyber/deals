@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "channel": "프리스토리지",
  "disclosure": "이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
  "products": [
@@ -293,6 +293,18 @@
    "category": "생활·가전",
    "url": "https://link.coupang.com/a/jwDxBKTLJ6",
    "updated": "2026-12-16",
+   "sample": false,
+   "partner": true
+  },
+  {
+   "id": 26,
+   "name": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커 미니 휴대용 무선 방수 (A31X1)",
+   "reason": "샤워할 때도 들고 들어가는 2만 원대 미니 블루투스 스피커 — IP67 방수·방진(1m·30분, 물에 뜸)에 최대 20시간 재생, 5W 출력·블루투스 5.4, 스트랩 손잡이, 265g, USB-C 충전, 전용 앱 EQ, 같은 모델끼리 스테레오. 평점 4.8·상품평 약 1,800개, 로켓배송, 25,900원(정가 29,900원). 5W라 넓은 방·파티용 메인 스피커로는 부족하고, 스테레오 묶기는 최신 버전끼리만 된다.",
+   "point": "물에 떠오르는 미니 스피커",
+   "image": "images/p26.jpg",
+   "category": "생활·가전",
+   "url": "https://link.coupang.com/a/jxQpe8JKsS",
+   "updated": "2026-12-17",
    "sample": false,
    "partner": true
   }
