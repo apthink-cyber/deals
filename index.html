@@ -234,19 +234,28 @@
     return Number(n).toLocaleString("ko-KR") + "원";
   }
 
+  /* 숫자·문자열("25,900원", "13% 할인") 둘 다 받아 숫자만 뽑는다 */
+  function toNum(v) {
+    if (v == null) return null;
+    if (typeof v === "number") return isFinite(v) ? v : null;
+    var digits = String(v).replace(/[^0-9.]/g, "");
+    if (!digits) return null;
+    var n = Number(digits);
+    return isFinite(n) ? n : null;
+  }
+
   /* price·discount 필드가 있을 때만 가격 줄을 그린다 (없는 상품도 레이아웃 유지) */
   function priceHTML(p, showList) {
-    if (p.price == null || p.price === "") return "";
-    var priceNum = Number(p.price);
-    if (!isFinite(priceNum)) return "";
-    var dcNum = Number(p.discount);
-    var hasDc = isFinite(dcNum) && dcNum > 0;
-    var listNum = Number(p.listPrice);
-    var hasList = hasDc && isFinite(listNum) && listNum > priceNum;
+    var priceNum = toNum(p.price);
+    if (priceNum == null || priceNum <= 0) return "";
+    var dcNum = toNum(p.discount);
+    var hasDc = dcNum != null && dcNum > 0;
+    var listNum = toNum(p.listPrice);
+    var hasList = hasDc && listNum != null && listNum > priceNum;
     return '<p class="price-row">' +
       (showList && hasList ? '<span class="was">' + won(listNum) + "</span>" : "") +
       '<span class="price">' + won(priceNum) + "</span>" +
-      (hasDc ? '<span class="dc">' + dcNum + "% 할인</span>" : "") +
+      (hasDc ? '<span class="dc">' + Math.round(dcNum) + "% 할인</span>" : "") +
       "</p>";
   }
 
@@ -285,7 +294,7 @@
       if (idMode) return Number(p.id) === qNum;
 
       var hay = [p.name, p.reason, p.point, p.category, "#" + p.id, p.id + "번",
-        p.price != null ? String(p.price) : "", p.price != null ? won(p.price) : ""].join(" ").toLowerCase();
+        p.price != null ? String(p.price) : "", toNum(p.price) ? won(toNum(p.price)) : ""].join(" ").toLowerCase();
       return hay.indexOf(qLower) !== -1;
     });
   }
