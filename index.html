@@ -161,6 +161,7 @@
   .hero .tag{font-size:10.5px;font-weight:700;color:var(--ink-3);align-self:flex-start}
   .hero .price-row{gap:7px;margin-top:1px}
   .hero .price{font-size:18px}
+  .save-amt{font-size:11px;font-weight:800;color:var(--ink-2);white-space:nowrap}
   .hero h2{margin:0;font-size:15.5px;line-height:1.4;font-weight:800;letter-spacing:-.01em;word-break:keep-all;
     display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .hero .point{margin:0;font-size:12px;line-height:1.4;color:var(--accent);font-weight:800;word-break:keep-all;
@@ -328,10 +329,12 @@
     var hasDc = dcNum != null && dcNum > 0;
     var listNum = toNum(p.listPrice);
     var hasList = hasDc && listNum != null && listNum > priceNum;
+    var saveNum = hasList ? (listNum - priceNum) : 0;
     return '<p class="price-row">' +
       (showList && hasList ? '<span class="was">' + won(listNum) + "</span>" : "") +
       '<span class="price">' + won(priceNum) + "</span>" +
       (hasDc ? '<span class="dc">' + Math.round(dcNum) + "% 할인</span>" : "") +
+      (showList && saveNum >= 1000 ? '<span class="save-amt">−' + won(saveNum) + " 절약</span>" : "") +
       "</p>";
   }
 
