@@ -262,6 +262,7 @@
     <div class="list-bar">
       <p class="count" id="count">불러오는 중…</p>
       <div class="sort-bar" id="sortBar" role="group" aria-label="정렬 기준">
+        <button type="button" class="sort-btn" id="under10kBtn" data-filter="under10k" aria-pressed="false">1만 원 이하</button>
         <button type="button" class="sort-btn" data-sort="new" aria-pressed="true">최신순</button>
         <button type="button" class="sort-btn" data-sort="dc" aria-pressed="false">할인 높은순</button>
         <button type="button" class="sort-btn" data-sort="price" aria-pressed="false">낮은 가격순</button>
@@ -288,7 +289,7 @@
 (function () {
   "use strict";
 
-  var state = { q: "", category: "전체", sort: "new", products: [], categories: ["전체"], loaded: false, failed: false };
+  var state = { q: "", category: "전체", sort: "new", under10k: false, products: [], categories: ["전체"], loaded: false, failed: false };
 
   var $search = document.getElementById("search");
   var $clear = document.getElementById("clearBtn");
@@ -363,6 +364,10 @@
 
     var list = all().filter(function (p) {
       if (state.category !== "전체" && p.category !== state.category) return false;
+      if (state.under10k) {
+        var pn = toNum(p.price);
+        if (pn == null || pn <= 0 || pn > 10000) return false;
+      }
       if (!q) return true;
 
       /* 번호로 들어온 경우(쇼츠의 "N번") 해당 id 상품 */
@@ -451,6 +456,10 @@
   function renderSort() {
     if (!$sortBar) return;
     Array.prototype.forEach.call($sortBar.querySelectorAll(".sort-btn"), function (b) {
+      if (b.getAttribute("data-filter") === "under10k") {
+        b.setAttribute("aria-pressed", state.under10k ? "true" : "false");
+        return;
+      }
       b.setAttribute("aria-pressed", b.getAttribute("data-sort") === state.sort ? "true" : "false");
     });
   }
@@ -479,10 +488,11 @@
 
     if (!rows.length) {
       $hero.innerHTML = "";
+      var filteredNow = !!(state.q || state.category !== "전체" || state.under10k);
       $grid.innerHTML = '<div class="empty" style="grid-column:1/-1">' +
-        "<p>" + (state.q || state.category !== "전체" ? "조건에 맞는 상품이 없어요." : "아직 등록된 상품이 없어요.") + "</p>" +
-        (state.q || state.category !== "전체" ? "<span>다른 검색어로 찾아보거나 카테고리를 눌러 보세요.</span>" : "") +
-        (state.q || state.category !== "전체" ? '<button type="button" id="resetBtn">검색 조건 초기화</button>' : "") +
+        "<p>" + (filteredNow ? "조건에 맞는 상품이 없어요." : "아직 등록된 상품이 없어요.") + "</p>" +
+        (filteredNow ? "<span>다른 검색어로 찾아보거나 필터를 해제해 보세요.</span>" : "") +
+        (filteredNow ? '<button type="button" id="resetBtn">검색 조건 초기화</button>' : "") +
         "</div>";
       var b = document.getElementById("resetBtn");
       if (b) b.addEventListener("click", reset);
@@ -500,6 +510,7 @@
     state.q = "";
     state.category = "전체";
     state.sort = "new";
+    state.under10k = false;
     $search.value = "";
     $clear.classList.remove("on");
     renderChips();
@@ -526,6 +537,11 @@
     $sortBar.addEventListener("click", function (e) {
       var btn = e.target.closest(".sort-btn");
       if (!btn) return;
+      if (btn.getAttribute("data-filter") === "under10k") {
+        state.under10k = !state.under10k;
+        renderSort(); render();
+        return;
+      }
       state.sort = btn.getAttribute("data-sort");
       renderSort(); render();
     });
