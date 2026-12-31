@@ -249,10 +249,10 @@
   <div class="wrap">
     <div class="search-box">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21" stroke-linecap="round"></path></svg>
-      <input id="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="상품명 검색 (예: 압축팩, 키친타올, 코멧)" aria-label="상품명 검색" />
+      <input id="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="번호(#54) 또는 상품명 검색 (예: 54, 압축팩, 코멧)" aria-label="상품 번호 또는 상품명 검색" />
       <button id="clearBtn" type="button" aria-label="검색어 지우기">×</button>
     </div>
-    <p class="hint">유튜브·인스타 프로필에서 바로 들어오셨나요? 상품명이나 키워드로 검색해 보세요</p>
+    <p class="hint">유튜브 쇼츠에서 보고 오셨나요? 영상 속 번호(예: 54)를 치면 바로 떠요!</p>
     <div class="chips" id="chips" role="group" aria-label="카테고리 필터"></div>
   </div>
 </div>
@@ -415,7 +415,7 @@
       '<article class="card hero">' +
         '<div class="thumb">' + thumbHTML(p, true) + '</div>' +
         '<div class="body">' +
-          (isNew ? '<span class="badge-new">NEW</span>' : '<span class="tag">' + esc(p.category) + '</span>') +
+          (isNew ? '<span class="badge-new">NEW · #' + esc(p.id) + '</span>' : '<span class="tag">#' + esc(p.id) + ' · ' + esc(p.category) + '</span>') +
           "<h2>" + esc(p.name) + "</h2>" +
           priceHTML(p, true) +
           (p.point ? '<p class="point">' + esc(p.point) + "</p>" : "") +
@@ -442,7 +442,7 @@
       '<article class="card tile">' +
         '<div class="thumb">' + badges + thumbHTML(p, false) + "</div>" +
         '<div class="body">' +
-          '<span class="tag">' + esc(p.category) + "</span>" +
+          '<span class="tag">#' + esc(p.id) + ' · ' + esc(p.category) + "</span>" +
           "<h3>" + esc(p.name) + "</h3>" +
           priceHTML(p, false) +
           (p.point ? '<p class="point">' + esc(p.point) + "</p>" : "") +
