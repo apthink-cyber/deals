@@ -168,11 +168,18 @@
     display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
   .hero .reason{margin:0;font-size:12.5px;line-height:1.5;color:var(--ink-2);word-break:keep-all;
     display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .hero-actions{margin-top:auto;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
   .hero .cta{
-    margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;align-self:flex-start;
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;
     height:34px;padding:0 14px;border-radius:10px;background:var(--accent);color:var(--on-accent);
     font-size:13px;font-weight:800;text-decoration:none;letter-spacing:-.01em;
   }
+  .btn-copy{
+    display:inline-flex;align-items:center;justify-content:center;gap:4px;
+    height:34px;padding:0 12px;border-radius:10px;border:1px solid var(--line);
+    background:var(--surface);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer;
+  }
+  .btn-copy.ok{border-color:var(--accent);color:var(--accent)}
   .hero .cta:active{filter:brightness(.94)}
 
   /* 2열 사진 그리드 */
@@ -424,8 +431,12 @@
           priceHTML(p, true) +
           (p.point ? '<p class="point">' + esc(p.point) + "</p>" : "") +
           '<p class="reason">' + esc(p.reason) + "</p>" +
-          '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
-            'aria-label="' + esc(p.name) + ' 쿠팡에서 보기 (새 창)">쿠팡에서 보기 →</a>' +
+          '<div class="hero-actions">' +
+            '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
+              'aria-label="' + esc(p.name) + ' 쿠팡에서 보기 (새 창)">쿠팡에서 보기 →</a>' +
+            '<button type="button" class="btn-copy" data-copy-id="' + esc(p.id) + '" ' +
+              'aria-label="#' + esc(p.id) + ' 딥링크 복사">#' + esc(p.id) + ' 링크 복사</button>' +
+          '</div>' +
         "</div>" +
       "</article>"
     );
@@ -537,6 +548,23 @@
     if (!btn) return;
     state.category = btn.getAttribute("data-cat");
     renderChips(); render();
+  });
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest(".btn-copy");
+    if (!btn) return;
+    var id = btn.getAttribute("data-copy-id");
+    var url = window.location.origin + window.location.pathname + "#" + id;
+    var done = function () {
+      var orig = "#" + id + " 링크 복사";
+      btn.textContent = "복사됨 ✓";
+      btn.classList.add("ok");
+      setTimeout(function () { btn.textContent = orig; btn.classList.remove("ok"); }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(function () { window.prompt("아래 링크를 복사하세요", url); });
+    } else {
+      window.prompt("아래 링크를 복사하세요", url);
+    }
   });
   if ($sortBar) {
     $sortBar.addEventListener("click", function (e) {
