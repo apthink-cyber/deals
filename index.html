@@ -278,8 +278,8 @@
 
 <footer>
   <div class="wrap">
-    <p class="fnote">프리스토리지 · 쇼츠 소개 상품 모음</p>
-    <p>상품 문의·요청은 유튜브 채널 댓글로 남겨 주세요.</p>
+    <p class="fnote">프리스토리지 · 쇼츠·릴스 소개 상품 모음</p>
+    <p>상품 문의·요청은 유튜브·인스타 댓글로 남겨 주세요.</p>
     <p>가격·재고·배송 조건은 쿠팡 판매 페이지 기준이며, 시점에 따라 달라질 수 있습니다.</p>
     <p id="footDisclosure">이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p id="updated" style="margin-top:10px"></p>
@@ -416,7 +416,8 @@
   function heroHTML(p, isNew) {
     return (
       '<article class="card hero">' +
-        '<div class="thumb">' + thumbHTML(p, true) + '</div>' +
+        '<a class="thumb" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
+          'aria-label="' + esc(p.name) + ' 쿠팡에서 보기 (새 창)">' + thumbHTML(p, true) + '</a>' +
         '<div class="body">' +
           (isNew ? '<span class="badge-new">NEW · #' + esc(p.id) + '</span>' : '<span class="tag">#' + esc(p.id) + ' · ' + esc(p.category) + '</span>') +
           "<h2>" + esc(p.name) + "</h2>" +
@@ -424,7 +425,7 @@
           (p.point ? '<p class="point">' + esc(p.point) + "</p>" : "") +
           '<p class="reason">' + esc(p.reason) + "</p>" +
           '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
-            'aria-label="' + esc(p.name) + ' 보러가기 (새 창)">보러가기 →</a>' +
+            'aria-label="' + esc(p.name) + ' 쿠팡에서 보기 (새 창)">쿠팡에서 보기 →</a>' +
         "</div>" +
       "</article>"
     );
@@ -443,7 +444,8 @@
     }
     return (
       '<article class="card tile">' +
-        '<div class="thumb">' + badges + thumbHTML(p, false) + "</div>" +
+        '<a class="thumb" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
+          'aria-label="' + esc(p.name) + ' 쿠팡에서 보기 (새 창)">' + badges + thumbHTML(p, false) + "</a>" +
         '<div class="body">' +
           '<span class="tag">#' + esc(p.id) + ' · ' + esc(p.category) + "</span>" +
           "<h3>" + esc(p.name) + "</h3>" +
