@@ -249,6 +249,7 @@
     <div class="disclosure" role="note">
       <b>고지</b>
       <span id="disclosureText">이 페이지의 링크 중 일부는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+      <span style="display:block;margin-top:4px;opacity:.82">※ 가격·재고·할인율은 확인 시점 기준이며 옵션에 따라 달라질 수 있습니다. 구매 전 판매 페이지에서 최신 조건을 확인해 주세요.</span>
     </div>
   </div>
 </header>
@@ -423,7 +424,7 @@
   function heroHTML(p, isNew) {
     return (
       '<article class="card hero">' +
-        '<a class="thumb" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
+        '<a class="thumb" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer" ' +
           'aria-label="' + esc(p.name) + ' 쿠팡에서 보기 (새 창)">' + thumbHTML(p, true) + '</a>' +
         '<div class="body">' +
           (isNew ? '<span class="badge-new">NEW · #' + esc(p.id) + '</span>' : '<span class="tag">#' + esc(p.id) + ' · ' + esc(p.category) + '</span>') +
@@ -432,7 +433,7 @@
           (p.point ? '<p class="point">' + esc(p.point) + "</p>" : "") +
           '<p class="reason">' + esc(p.reason) + "</p>" +
           '<div class="hero-actions">' +
-            '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
+            '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer" ' +
               'aria-label="' + esc(p.name) + ' 쿠팡에서 보기 (새 창)">쿠팡에서 보기 →</a>' +
             '<button type="button" class="btn-copy" data-copy-id="' + esc(p.id) + '" ' +
               'aria-label="#' + esc(p.id) + ' 딥링크 복사">#' + esc(p.id) + ' 링크 복사</button>' +
@@ -455,14 +456,14 @@
     }
     return (
       '<article class="card tile">' +
-        '<a class="thumb" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
+        '<a class="thumb" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer" ' +
           'aria-label="' + esc(p.name) + ' 쿠팡에서 보기 (새 창)">' + badges + thumbHTML(p, false) + "</a>" +
         '<div class="body">' +
           '<span class="tag">#' + esc(p.id) + ' · ' + esc(p.category) + "</span>" +
           "<h3>" + esc(p.name) + "</h3>" +
           priceHTML(p, false) +
           (p.point ? '<p class="point">' + esc(p.point) + "</p>" : "") +
-          '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" ' +
+          '<a class="cta" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer" ' +
             'aria-label="' + esc(p.name) + ' 쿠팡에서 보기 (새 창)">쿠팡에서 보기</a>' +
         "</div>" +
       "</article>"
