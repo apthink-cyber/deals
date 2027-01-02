@@ -482,9 +482,12 @@
   }
 
   function renderChips() {
+    var counts = state.catCounts || {};
     $chips.innerHTML = state.categories.map(function (c) {
+      var n = c === "전체" ? all().length : (counts[c] || 0);
+      var label = state.loaded && n > 0 ? esc(c) + ' <span style="opacity:.6;font-weight:600">' + n + '</span>' : esc(c);
       return '<button type="button" class="chip" data-cat="' + esc(c) + '" aria-pressed="' +
-        (state.category === c ? "true" : "false") + '">' + esc(c) + "</button>";
+        (state.category === c ? "true" : "false") + '">' + label + "</button>";
     }).join("");
   }
 
@@ -592,12 +595,22 @@
     .then(function (data) {
       state.products = Array.isArray(data.products) ? data.products : [];
 
-      /* 카테고리 칩은 products.json 내용에서 자동 생성 */
-      var seen = {};
-      state.categories = ["전체"];
+      /* 카테고리 칩은 products.json 내용에서 자동 생성 (상품 많은 순) */
+      var catCounts = {};
       all().forEach(function (p) {
-        if (p.category && !seen[p.category]) { seen[p.category] = true; state.categories.push(p.category); }
+        if (p.category) catCounts[p.category] = (catCounts[p.category] || 0) + 1;
       });
+      state.catCounts = catCounts;
+      var sortedCats = Object.keys(catCounts).sort(function (a, b) {
+        return catCounts[b] - catCounts[a] || a.localeCompare(b, "ko");
+      });
+      state.categories = ["전체"].concat(sortedCats);
+      var maxId = newestId();
+      if (maxId > 0) {
+        $search.placeholder = "번호(#" + maxId + ") 또는 상품명 검색 (예: " + maxId + ", 압축팩, 코멧)";
+        var $hint = document.querySelector(".hint");
+        if ($hint) $hint.textContent = "유튜브·인스타에서 보고 오셨나요? 영상 속 번호(예: " + maxId + ")를 치면 바로 떠요!";
+      }
 
       if (data.disclosure) {
         document.getElementById("disclosureText").textContent = data.disclosure;
